@@ -69,3 +69,16 @@ Service page: [correctover-recovery-admission/services](https://dshcorrectover.g
 
 **中文**  
 独立授权验证：证明 Agent 的动作没有超出实际被授予的授权，并交付第三方可离线复验的证据。我们不做又一个平台，我们占据裁决与证据层。
+
+
+## 📢 Call for Integrators (open, ongoing)
+
+We are looking for platform teams, gateway authors, and framework maintainers who want their agent tool-call authorization to be **independently verifiable** — not self-attested. Integrate in three steps, public credit all the way:
+
+1. **Wire the verifier** — `npx -y agent-runtime-guard` or pip `ccs-verifier` / MCP server `ccs-verifier-mcp` (free, unlicensed-time-limited).
+2. **Run the pinned conformance vectors** — 272 receipt vectors, replayable offline: Zenodo DOI 10.5281/zenodo.24618874, repo [`verifier-divergence-corpus`](https://github.com/DSHCorrectover/verifier-divergence-corpus) @ `5a6731390a48` (vectors lock `0c517462…a04`).
+3. **Get listed** — passing implementers are registered in AER-1 LISTINGS with their own pinned commit and hash lock (the listing format already carries the first third-party conformance row from an external implementer).
+
+**Why us, in third-party receipts:** official fix credit in openai-agents-python #6093→#6179 (merged 0.26.x, our vector used for validation) · normative-field adoption in x402 #4127 (`verifier_absent`) · implementer conformance row contributed *to us* in AER-1 v0.3 · official triage acceptance: Cline CLINE-3823, QwenLM #4615 (P1 confirmed) · co-authored AMEP joint note (merge 496b1d9).
+
+Open an issue in this org or reply on the relevant thread — vectors support is free, listing is free, and your integration gets a pinned, citable evidence trail.
