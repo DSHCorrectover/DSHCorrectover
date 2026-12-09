@@ -14,4 +14,4 @@ We test claims about agent security and cryptography the only way that survives 
 ## How we work
 1. Fixed vectors, SHA-256-locked. 2. Public source builds only. 3. Harness carries a mutation self-test — a matrix that cannot fail proves nothing. 4. Retractions are public and stay published.
 
-Guigui Wang, Correctover · [factory status](https://correctover-api.pages.dev/dashboard) · [free verdict API](https://correctover-api.pages.dev/register)
+Guigui Wang, Correctover · [factory status](https://data.correctover.com/dashboard) · [free verdict API](https://data.correctover.com/register)
