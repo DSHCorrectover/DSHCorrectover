@@ -41,6 +41,7 @@ Prepayment required after scope confirmation. Asynchronous only. (A limited pilo
 - **Ed25519 small-order acceptance** — zero-key forgery accepted across every tested @noble/curves release. → [verifier-divergence-corpus](https://github.com/DSHCorrectover/verifier-divergence-corpus)
 - **openai/openai-agents-python** — session-isolation defect; our tenant_id vector led to fix #6179, merged in 0.26.0.
 - **MCP registry census** — 42,163 servers mapped with per-server exposure fields, weekly refresh. → [mcp-registry-census](https://github.com/DSHCorrectover/mcp-registry-census)
+- **Self-verification case (2026-12-26)** — ECR/RA stack: 576/576 verifier agreement, negative branches exercised live, SHA-256 vector locks public. Independence-graded SELF-VERIFIED — closing that gap is what the pilot is for. → [SELF-VERIFICATION.md](https://github.com/DSHCorrectover/agent-audit/blob/main/SELF-VERIFICATION.md)
 - **P-256 implementation defense census** — independent, replayable. → [p256-verdict-matrix](https://github.com/DSHCorrectover/p256-verdict-matrix)
 
 ## How we work
