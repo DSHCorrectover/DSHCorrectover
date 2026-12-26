@@ -14,6 +14,16 @@ We test claims about agent security and cryptography the only way that survives 
 
 **Running record of upstream verification work:** [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield) — what we tested, what came back, where the artifacts live, and the one claim we retracted (kept on the wall on purpose).
 
+### Core public assets
+
+| Repository | Purpose |
+|---|---|
+| [correctover-scan](https://github.com/DSHCorrectover/correctover-scan) | MCP/agent scanner (`npx correctover-scan`) + pilot intake |
+| [agent-runtime-guard](https://github.com/DSHCorrectover/agent-runtime-guard) | Fail-closed runtime interceptor issuing offline-verifiable receipts |
+| [ccs-conformance-vectors](https://github.com/DSHCorrectover/ccs-conformance-vectors) | Signed conformance vectors (CC0) |
+| [mcp-session-audit](https://github.com/DSHCorrectover/mcp-session-audit) | Session-as-Identity binding audit suite |
+| [agent-audit](https://github.com/DSHCorrectover/agent-audit) | Verification service entry — [pilot spec](https://github.com/DSHCorrectover/agent-audit/blob/main/PILOT.md) |
+
 ## Selected work
 - **microsoft/SymCrypt** — 3,003/3,003 ML-DSA cross-run agreement with OpenSSL baseline, zero divergence. Maintainer tagged it `enhancement`. → [pqc-verifier-divergence-corpus](https://github.com/DSHCorrectover/pqc-verifier-divergence-corpus)
 - **Ed25519 small-order acceptance** — zero-key forgery accepted across every tested @noble/curves release. → [verifier-divergence-corpus](https://github.com/DSHCorrectover/verifier-divergence-corpus)
