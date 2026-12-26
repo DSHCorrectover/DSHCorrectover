@@ -1,8 +1,14 @@
 # Correctover — independent verification of AI-agent & crypto behavior
 
-**The gap:** your MCP/agent control plane does authentication and policy — but nothing proves a tool call stayed inside the authorization actually granted, in a form your auditor can re-verify offline. **We close that gap** — signed, byte-level reproducible evidence (SOC 2 CC6-8 / EU AI Act / ISO 42001).
+Most control planes and gateways answer: *can this tool call run under current policy?* We answer a different question:
 
-→ [**Reproducibility Pilot — two slots this quarter, request via issue**](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [Engagement details](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
+> **Did this specific tool call stay within the authorization that was actually granted — and can a third party re-verify that decision offline, without trusting our console?**
+
+We deliver signed, offline-re-verifiable evidence: CCS receipts (Ed25519, RFC 8785 canonical JSON, hash-chained) + byte-level reproducible dossiers mapped to SOC 2 CC6-8 / EU AI Act Art.12/15 / ISO 42001.
+
+**What you can do right now**
+1. **Run the public vectors** — everything is pinned and replayable (assets below).
+2. **Apply for the first-customer pilot** — limited seats this quarter; goal: the first publicly citable real-deployment dossier. → [Open an issue using the pilot template](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [Engagement details](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
 
 We test claims about agent security and cryptography the only way that survives scrutiny: pin the inputs, build from public source, call public APIs only, and check in the replay scripts. Numbers we publish can be re-derived by anyone with a terminal.
 
