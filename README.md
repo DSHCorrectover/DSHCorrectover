@@ -1,5 +1,9 @@
 # Correctover — independent verification of AI-agent & crypto behavior
 
+**The gap:** your MCP/agent control plane does authentication and policy — but nothing proves a tool call stayed inside the authorization actually granted, in a form your auditor can re-verify offline. **We close that gap** — signed, byte-level reproducible evidence (SOC 2 CC6-8 / EU AI Act / ISO 42001).
+
+→ [**Reproducibility Pilot — two slots this quarter, request via issue**](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [Engagement details](https://dshcorrectover.github.io/correctover-recovery-admission/services.html)
+
 We test claims about agent security and cryptography the only way that survives scrutiny: pin the inputs, build from public source, call public APIs only, and check in the replay scripts. Numbers we publish can be re-derived by anyone with a terminal.
 
 **Running record of upstream verification work:** [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield) — what we tested, what came back, where the artifacts live, and the one claim we retracted (kept on the wall on purpose).
