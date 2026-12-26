@@ -14,10 +14,17 @@ We test claims about agent security and cryptography the only way that survives 
 
 **Running record of upstream verification work:** [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield) — what we tested, what came back, where the artifacts live, and the one claim we retracted (kept on the wall on purpose).
 
-### Paid entry — fixed-scope verification
+### Paid — Sprint Verification
 
-Single-scope authorization evidence check. Fixed price quoted on scope confirmation (async by email). Deliverable: signed, offline-reproducible evidence pack + written conclusion. Prepayment to begin; no calls.
-→ [Open a paid inquiry](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=paid-inquiry.yml) · [Pilot (2 slots, exchange for citable case)](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml)
+Single-scope authorization evidence check.
+**Fixed price: $4,800.**
+Deliverable: signed, offline-reproducible evidence pack + written conclusion.
+
+Start:
+- [Open a Sprint Inquiry issue](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=sprint-inquiry.yml), or
+- Email wangguigui@correctover.com with the exact scope.
+
+Prepayment required after scope confirmation. Asynchronous only. (A limited pilot — full dossier in exchange for a citable case — exists for teams who prefer that exchange: [pilot request](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [spec](https://github.com/DSHCorrectover/agent-audit/blob/main/PILOT.md))
 
 ### Core public assets
 
