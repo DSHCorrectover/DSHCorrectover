@@ -14,14 +14,13 @@ We test claims about agent security and cryptography the only way that survives 
 
 **Running record of upstream verification work:** [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield) — what we tested, what came back, where the artifacts live, and the one claim we retracted (kept on the wall on purpose).
 
-### Paid — Sprint Verification
+### Paid — Independent verification & continuous conformance
 
-Single-scope authorization evidence check.
-**Fixed price: $4,800.**
-Deliverable: signed, offline-reproducible evidence pack + written conclusion.
+Third-party evidence your own agents cannot establish against themselves.
+Two pillars: **independent verification** (signed, offline-replayable evidence packs, dispute dossiers, execution-vs-report divergence evidence) and **continuous conformance** (a CI gate that re-runs with every release, backed by a DOI-registered cross-implementation vector corpus). Scoped quotes per pillar — no one-off audit engagements.
 
 Start:
-- [Open a Sprint Inquiry issue](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=sprint-inquiry.yml), or
+- [Open a scoping inquiry issue](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=sprint-inquiry.yml), or
 - Email wangguigui@correctover.com with the exact scope.
 
 Prepayment required after scope confirmation. Asynchronous only. (A limited pilot — full dossier in exchange for a citable case — exists for teams who prefer that exchange: [pilot request](https://github.com/DSHCorrectover/correctover-scan/issues/new?template=pilot-request.yml) · [spec](https://github.com/DSHCorrectover/agent-audit/blob/main/PILOT.md))
