@@ -14,6 +14,16 @@ We test claims about agent security and cryptography the only way that survives 
 
 **Running record of upstream verification work:** [correctover-api.pages.dev/battlefield](https://correctover-api.pages.dev/battlefield) — what we tested, what came back, where the artifacts live, and the one claim we retracted (kept on the wall on purpose).
 
+
+### Third-party adoption record
+[![](https://img.shields.io/badge/x402-verifier__absent%20field%20%2B%20corpus%20cited-3D5AFE)](https://github.com/x402-foundation/x402/issues/4127)
+[![](https://img.shields.io/badge/AER--1-ledger%20rows%20pinned%20to%20our%20corpus-00B8A9)](https://github.com/zambodotdev/aer-1/blob/main/docs/implementer-rows.md)
+[![](https://img.shields.io/badge/CoreGuard-FIRST__SEEN%20PR%20%23231%20merged-6C5CE7)](https://github.com/coreguard-global/CoreGuard/pull/231)
+[![](https://img.shields.io/badge/openai--agents--python-fix%20%236179%20merged%20v0.26.0-10B981)](https://github.com/openai/openai-agents-python/pull/6179)
+[![](https://img.shields.io/badge/SymCrypt-3003%2F3003%20ML--DSA%20agreement-F59E0B)](https://github.com/DSHCorrectover/pqc-verifier-divergence-corpus)
+
+*Adoption records, not endorsements: each badge links the primary public artifact — upstream parties citing, pinning, or merging our fixed vectors and replay verdicts. Everything above is independently click-verifiable.*
+
 ### Paid — Independent verification & continuous conformance
 
 Third-party evidence your own agents cannot establish against themselves.
